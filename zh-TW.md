@@ -7,6 +7,11 @@
 ET01::BIT bit;
 ```
 
+## 引入函式庫
+```cpp
+#include "ET01.hpp"
+```
+
 ## exgcd 擴展歐幾里得演算法
 file: `exgcd.cpp`
 
@@ -33,6 +38,12 @@ std::pair<
 ```
 其中 `re.first` 為最大公因數，`re.second.first` 為 $x$，`re.second.second` 為 $y$。
 
+### example
+```cpp
+auto re = ET01::exgcd(3, 5);
+// re= {1, {-2, 1}}
+```
+
 ## mod_1 模反元素
 file: `exgcd.cpp`
 
@@ -53,6 +64,14 @@ long long int
 ```
 若該回傳值為 `-1` 表示 $a$ 對於 $mod\,n$ 沒有模反元素  
 否則，該回傳值即為 $a^{-1}$ 對於 $mod\,n$。
+
+### example
+```cpp
+auto re = ET01::mod_1(3, 5);
+// re = 2
+auto re2 = ET01::mod_1(2, 4);
+// re2 = -1
+```
 
 ## BIT 樹狀樹組
 file: `BIT.cpp`
