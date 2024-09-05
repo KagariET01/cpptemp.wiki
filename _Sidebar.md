@@ -1,2 +1,0 @@
-- [zh-TW](/KagariET01/cpptemp/wiki/zh-TW)
-  - [Reference](/KagariET01/cpptemp/wiki/zh-TW/Reference)
